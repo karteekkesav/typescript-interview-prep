@@ -1,0 +1,24 @@
+{
+  "name": "typescript-interview-prep",
+  "version": "1.0.0",
+  "description": "TypeScript interview preparation notes and executable examples.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "start": "ts-node",
+    "example": "ts-node"
+  },
+  "keywords": [
+    "typescript",
+    "interview",
+    "practice"
+  ],
+  "author": "Karteek Kesav Velagaleti",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
